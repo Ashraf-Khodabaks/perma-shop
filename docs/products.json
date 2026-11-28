@@ -1,4 +1,3 @@
-
 [
   {
     "id": "parka",
@@ -8,30 +7,11 @@
     "price": 189.0,
     "description": "Hooded rain parka with taped seams. Rain beads up and runs off.",
     "content": "100% recycled polyester, taped seams",
-    "finish": "Fluorocarbon water-repellent finish (DWR)",
-    "wash": "Machine wash at 30°C. The finish wears off over time.",
-    "afterwards": "PFAS don't break down. They stay in water and soil after the jacket is thrown away.",
-    "altName": "The same parka with a PFAS-free finish",
-    "altNote": "Wax or silicone-based repellents work for everyday rain. In heavy storms, fluorinated finishes tend to do better.",
+    "wash": "Machine wash at 30°C.",
     "colors": [
-      {
-        "id": "black",
-        "name": "Black",
-        "image": "img/parka-black.jpg",
-        "hex": "#222222"
-      },
-      {
-        "id": "navy",
-        "name": "Navy",
-        "image": "img/parka-navy.jpg",
-        "hex": "#172B45"
-      },
-      {
-        "id": "olive",
-        "name": "Olive",
-        "image": "img/parka-olive.jpg",
-        "hex": "#596044"
-      }
+      { "id": "black", "name": "Black", "image": "img/parka-black.jpg", "hex": "#222222" },
+      { "id": "navy", "name": "Navy", "image": "img/parka-navy.jpg", "hex": "#172B45" },
+      { "id": "olive", "name": "Olive", "image": "img/parka-olive.jpg", "hex": "#596044" }
     ]
   },
   {
@@ -56,11 +36,7 @@
     "price": 129.0,
     "description": "Waterproof sneaker for wet streets and muddy parks.",
     "content": "Recycled mesh upper, rubber sole",
-    "finish": "Waterproof coating on the upper",
-    "wash": "Wipe clean only. Do not machine wash.",
-    "afterwards": "Scuffing and cleaning can release bits of the coating into dust and rinse water.",
-    "altName": "Leather shoes or PFAS-free proofing",
-    "altNote": "Natural wax proofing keeps shoes dry in the city and can be reapplied at home."
+    "wash": "Wipe clean only. Do not machine wash."
   },
   {
     "id": "cargo",
@@ -68,13 +44,9 @@
     "name": "Hiking cargo pants",
     "category": "Trousers",
     "price": 95.0,
-    "description": "Cargo pants that shrugs off coffee. Spills bead up and roll off.",
+    "description": "Hiking cargo pants with roomy pockets.",
     "content": "98% cotton, 2% elastane",
-    "finish": "Fluorinated stain and soil-release finish",
-    "wash": "Machine wash at 40°C. Part of the finish goes down the drain with every wash.",
-    "afterwards": "Treatment plants don't filter out PFAS well, so they pass through to rivers and the sea.",
-    "altName": "Untreated cotton, or silica or polyurethane-based treatments",
-    "altNote": "Untreated, tightly woven cotton is easier to clean than most people expect. Silica and polyurethane treatments give some stain resistance without PFAS."
+    "wash": "Machine wash at 40°C."
   },
   {
     "id": "hat",
@@ -84,11 +56,7 @@
     "price": 45.0,
     "description": "Bucket hat with a wide brim. Keeps rain off your face.",
     "content": "100% cotton canvas",
-    "finish": "Water-repellent finish (fluorinated)",
-    "wash": "Spot clean only.",
-    "afterwards": "Same finish as the parka, just on a smaller item.",
-    "altName": "Waxed cotton hat",
-    "altNote": "Waxed cotton repels water without fluorinated chemicals. It also gets better looking with age."
+    "wash": "Spot clean only."
   },
   {
     "id": "wax",
@@ -96,15 +64,9 @@
     "name": "Wax",
     "category": "Gear",
     "price": 38.0,
-    "description": "Glide wax for the base of your skis. Faster on the piste.",
-    "content": "Paraffin wax with a fluorinated additive",
-    "finish": "Fluorinated glide additive",
-    "finishLabel": "Additive",
-    "wash": "Rubbed or ironed into the ski base. It wears off on the snow while you ski.",
-    "washLabel": "Use",
-    "afterwards": "The wax that wears off stays on the snow. Fluorinated additives don't break down and can end up in meltwater and soil.",
-    "altName": "Fluorine-free glide wax",
-    "altNote": "Fluorine-free waxes work for everyday skiing. They can be a bit slower in some snow."
+    "description": "Fluorine-free glide wax for the base of your skis.",
+    "content": "Paraffin wax, fluorine-free",
+    "wash": "Apply to a clean ski base."
   },
   {
     "id": "gloves",
@@ -112,27 +74,19 @@
     "name": "Gloves",
     "category": "Gloves",
     "price": 79.0,
-    "description": "Insulated ski gloves that keep out wet snow.",
-    "content": "Recycled polyester shell, synthetic insulation",
-    "finish": "Fluorocarbon water-repellent finish (DWR)",
-    "wash": "Hand wash at 30°C. The finish wears off over time.",
-    "afterwards": "Washing sends part of the finish into the wastewater, and PFAS pass through treatment plants.",
-    "altName": "PFAS-free water-repellent gloves",
-    "altNote": "Wax or silicone-based finishes keep out wet snow, but you may need to reapply them more often."
+    "description": "Leather ski gloves with a soft knit cuff.",
+    "content": "Leather shell, knit cuff",
+    "wash": "Wipe clean with a damp cloth. Air-dry away from heat."
   },
   {
     "id": "jacket",
     "collection": "alpine",
-    "name": "Glacier Down Jacket",
+    "name": "Glacier Puffer Jacket",
     "category": "Ski jacket",
     "price": 329.0,
-    "description": "Short down jacket with a faux-fur hood. Warm and water-repellent.",
-    "content": "Cotton-polyester shell, down fill, polyester faux-fur trim",
-    "finish": "Fluorocarbon water-repellent finish (DWR) on the shell",
-    "wash": "Gentle wash at 30°C. The finish wears off over time.",
-    "afterwards": "Washing and wear send part of the finish into wastewater. PFAS pass through treatment plants.",
-    "altName": "The same jacket with a PFAS-free finish",
-    "altNote": "Wax or silicone-based finishes keep out light snow and drizzle. In wet snow you may need to reapply them more often."
+    "description": "Short puffer jacket with a faux-fur hood. Warm and water-repellent.",
+    "content": "Cotton-polyester shell, synthetic insulation, polyester faux-fur trim",
+    "wash": "Gentle wash at 30°C."
   },
   {
     "id": "boots",
@@ -140,15 +94,10 @@
     "name": "Piste Ski Boots",
     "category": "Ski boots",
     "price": 449.0,
-    "description": "Four-buckle ski boots with a soft, warm liner.",
+    "description": "Ski boots with four buckles and a soft, warm liner.",
     "content": "Polyurethane shell, felt liner, metal buckles",
-    "finish": "Fluorinated water-repellent treatment on the liner",
-    "wash": "Wipe the shell clean. Air-dry the liner. Do not machine wash.",
-    "afterwards": "Wear and cleaning can release bits of the treatment into dust and meltwater.",
-    "altName": "Boots with a PFAS-free liner treatment",
-    "altNote": "Liners without a fluorinated treatment stay warm. They can take longer to dry once wet."
+    "wash": "Wipe the shell clean. Air-dry the liner."
   },
-
   {
     "id": "suit",
     "collection": "alpine",
@@ -157,10 +106,6 @@
     "price": 389.0,
     "description": "One-piece insulated ski suit with a belt and a contrast collar.",
     "content": "Recycled polyester shell, synthetic insulation",
-    "finish": "Fluorocarbon water-repellent finish (DWR)",
-    "wash": "Gentle wash at 30°C. The finish wears off over time.",
-    "afterwards": "Washing and wear send part of the finish into wastewater. PFAS pass through treatment plants.",
-    "altName": "The same suit with a PFAS-free finish",
-    "altNote": "Wax or silicone-based finishes keep out light snow. In wet snow you may need to reapply them more often."
+    "wash": "Gentle wash at 30°C."
   }
 ]

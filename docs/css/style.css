@@ -965,3 +965,7 @@ footer,
 }
 .gauge { background: #E7E0D5; }
 .color-option { outline-color: #D9CFC1; }
+
+@media (min-width: 1201px) {
+    .grid { grid-template-columns: repeat(5, 1fr); }
+}
