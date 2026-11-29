@@ -3,7 +3,6 @@
 
 const CLAIM = 'Made without intentionally added PFAS';
 
-// Let op: controleer dit bereik en de eenheid in de bronnen.
 // Gremmel et al. (2016) meldt 0.03-719 µg/m² voor 16 jassen.
 const AMOUNT_JACKET = '0.03–719 µg/m²';
 
