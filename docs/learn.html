@@ -6,6 +6,7 @@
     <title>The label - Perma</title>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/avoid.css">
 </head>
 <body>
 
@@ -13,6 +14,7 @@
     <a class="logo" href="index.html">PERMA</a>
     <nav>
         <a href="index.html#collection">Shop</a>
+        <a href="materials.html">Materials</a>
         <a href="journey.html">Our journey</a>
         <a href="learn.html" aria-current="page">The label</a>
         <a href="care.html">Care</a>
@@ -20,7 +22,7 @@
     </nav>
 </header>
 
-<main class="prose">
+<main class="prose learn-prose">
     <h1>What’s in the finish?</h1>
     <p class="intro">Water and stains slide off many jackets, shoes and trousers. In many of them, that trick comes from a family of chemicals called PFAS. Everything on this site is made without intentionally added PFAS. This page explains why.</p>
 
@@ -38,7 +40,7 @@
     <p class="note">Most PFAS have never been studied one by one. Because there are so many, scientists and regulators increasingly look at them as a group.</p>
 
     <h2>What Europe is doing</h2>
-    <p>In 2023, Denmark, Germany, the Netherlands, Norway and Sweden sent the European Chemicals Agency a proposal to restrict PFAS as a group. It is still being evaluated, so check ECHA for the latest status.</p>
+    <p>In 2023, Denmark, Germany, the Netherlands, Norway and Sweden sent the European Chemicals Agency a proposal to restrict PFAS as a group. See <a href="#better">Is it getting better?</a> below for the latest 2026 rules and ECHA milestones.</p>
 
     <h2>Not every waterproof jacket contains PFAS</h2>
     <p>PFAS-free finishes exist for many everyday uses. They can perform differently, especially in extreme weather. For a commute in the rain, you probably need less than the label promises.</p>
@@ -51,14 +53,161 @@
         <li>Repair and reuse. A longer life for a garment means fewer new finishes.</li>
     </ul>
 
-    <h2>Sources</h2>
+    <section id="label" class="learn-section">
+        <h2>How to read our label</h2>
+        <p class="learn-lede">Every product has a label like this one. It shows how likely this kind of product is to carry PFAS when it is made the conventional way, so you can see what you avoid by choosing ours. It does not measure your exposure or your health risk.</p>
+
+        <div class="label-guide">
+            <div class="mock-tag" aria-label="Annotated example of a Perma care and content label">
+                <div class="mock-tag-title">Perma · care &amp; content</div>
+                <div class="mock-tag-rule"></div>
+                <div class="mock-tag-field">
+                    <span class="mock-tag-kicker">Content</span>
+                    <span class="mock-tag-val">[shell fabric, from products.json]</span>
+                </div>
+                <div class="mock-tag-field">
+                    <span class="mock-tag-kicker">Made with</span>
+                    <span class="mock-tag-val">No fluorinated DWR finish</span>
+                </div>
+                <div class="mock-tag-field">
+                    <span class="mock-tag-kicker">You avoid</span>
+                    <div class="mock-tag-badge-row">
+                        <span class="chip high">High</span>
+                        <span class="callout-num" aria-hidden="true">1</span>
+                    </div>
+                </div>
+                <div class="mock-tag-field">
+                    <span class="mock-tag-kicker">Evidence</span>
+                    <div class="mock-tag-badge-row">
+                        <span class="ev strong">Strong</span>
+                        <span class="callout-num" aria-hidden="true">2</span>
+                    </div>
+                </div>
+                <div class="mock-tag-field">
+                    <span class="mock-tag-kicker">Care</span>
+                    <span class="mock-tag-val">[care line, from products.json]</span>
+                </div>
+            </div>
+
+            <div class="label-legends">
+                <div class="legend-group">
+                    <div class="legend-heading">
+                        <span class="callout-num" aria-hidden="true">1</span>
+                        <h3>Level: what you avoid</h3>
+                    </div>
+                    <div class="legend-row">
+                        <span class="chip high legend-chip">High</span>
+                        <p>PFAS were found in most tested versions of this product, or of a closely related product made the same way.</p>
+                    </div>
+                    <div class="legend-row">
+                        <span class="chip medium legend-chip">Medium</span>
+                        <p>PFAS were found in some tested versions, or the tests disagree.</p>
+                    </div>
+                    <div class="legend-row">
+                        <span class="chip unknown legend-chip">Low / unknown</span>
+                        <p><b>Few or no PFAS found, or no test of this kind of product.</b> The three steps on each product page show which. It does not mean safe.</p>
+                    </div>
+                </div>
+
+                <div class="legend-group">
+                    <div class="legend-heading">
+                        <span class="callout-num" aria-hidden="true">2</span>
+                        <h3>Evidence: how solid the tests are</h3>
+                    </div>
+                    <div class="legend-row">
+                        <span class="ev strong legend-ev">Strong</span>
+                        <p>Measured in peer-reviewed studies or by government institutes.</p>
+                    </div>
+                    <div class="legend-row">
+                        <span class="ev moderate legend-ev">Moderate</span>
+                        <p>Consistent results from tests by environmental or consumer organisations.</p>
+                    </div>
+                    <div class="legend-row">
+                        <span class="ev weak legend-ev">Weak</span>
+                        <p>One test, an old test, a similar product instead of this one, or no test at all.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="learn-foot">The level describes the product type. The evidence badge describes how far you can trust that level. <a href="#limits">What we don’t know</a> · <a href="#sources">Sources</a></p>
+    </section>
+
+    <section id="limits" class="learn-section">
+        <h2>What we don’t know</h2>
+        <p class="learn-lede">The label reports what researchers have found. These are the limits of that research.</p>
+
+        <div class="limit-list">
+            <article class="limit-card">
+                <span class="limit-num" aria-hidden="true">1</span>
+                <div class="limit-body">
+                    <h3>Fluorine is a signal, not proof</h3>
+                    <p>Most tests measure total fluorine. A high value points to PFAS, but it does not say which PFAS are there or whether they come out.</p>
+                    <p class="card-source">Source: NRDC (2026), method notes</p>
+                </div>
+            </article>
+            <article class="limit-card">
+                <span class="limit-num" aria-hidden="true">2</span>
+                <div class="limit-body">
+                    <h3>Common tests can miss most of the PFAS in textiles</h3>
+                    <p>Many tests look for a short list of loose PFAS molecules. More than 75% of the PFAS in textile products are polymers, which such tests can overlook.</p>
+                    <p class="card-source">Source: European Environment Agency (2024)</p>
+                </div>
+            </article>
+            <article class="limit-card">
+                <span class="limit-num" aria-hidden="true">3</span>
+                <div class="limit-body">
+                    <h3>Many tests are old</h3>
+                    <p>Several key tests date from 2011 to 2019. Makers have changed their finishes since, so older results can overstate what is on sale today.</p>
+                    <p class="card-source">Sources: Gremmel et al. (2016); Greenpeace (2016); Ecology Center (2019)</p>
+                </div>
+            </article>
+            <article class="limit-card">
+                <span class="limit-num" aria-hidden="true">4</span>
+                <div class="limit-body">
+                    <h3>Wearing is hardly measured</h3>
+                    <p>For shoes and hats we found no study that measured how much PFAS gets out of the product. For jackets and gloves there are only lab simulations of wearing and washing on a handful of products, and they do not all agree.</p>
+                    <p class="card-source">Sources: our own literature search, November 2026; Danish EPA, Survey 136 (rev. 2022); Berlinski et al. (2025)</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="better" class="learn-section">
+        <h2>Is it getting better?</h2>
+        <p class="learn-lede">In some places, yes. Brands are changing products and governments are setting limits. The picture is still incomplete.</p>
+
+        <div class="better-grid">
+            <article class="better-card">
+                <div class="better-kicker">Products · NRDC, June 2026</div>
+                <h3>Far less PFAS in rain jackets from big brands</h3>
+                <p>American tests found that major outdoor brands cut PFAS in raincoats by 97 to 99.99% compared with tests about three years earlier. Of 46 samples of rainwear, athletic pants, swimwear and shoes, 38 were below 10 ppm.</p>
+                <p>Not everything improved. 24 of 115 results were at or above 100 ppm, most of them tablecloths, pet items, reusable diapers and bags. The authors call the sample a small baseline, not a survey.</p>
+                <p class="card-source">Source: <a href="https://www.nrdc.org/sites/default/files/2026-06/PFAS_Textile_Testing_R_26-06-C_05_locked.pdf">NRDC (2026), PFAS textile testing</a></p>
+            </article>
+            <article class="better-card">
+                <div class="better-kicker">Rules · Denmark, France and the EU</div>
+                <h3>Denmark bans PFAS in clothing and shoes from 1 July 2026</h3>
+                <p>The ban covers clothing, footwear and waterproofing agents with 50 mg fluorine per kg or more. Shops may sell old stock until 1 January 2027. Professional and safety clothing is exempt.</p>
+                <p>In the EU, the scientific committees of ECHA have finished their evaluation. On 19 November 2026 ECHA confirmed that its committee for socio-economic analysis had adopted its opinion; the text is still to be published. Both committees support restricting PFAS as a group, with exceptions for specific uses. The European Commission now has to propose the restriction, which EU countries then discuss and vote on.</p>
+                <p>Elsewhere in Europe, France has banned clothing and shoes for consumers that contain PFAS since 1 January 2026, with exceptions and limits. Since 10 October 2026, an EU-wide rule also caps one specific PFAS, PFHxA, in clothing and shoes for the general public. Products already on the market before that date are not covered.</p>
+                <p class="card-source">Sources: <a href="https://www.tuvsud.com/en/knowledge-hub/technical-updates/consumer-products-and-retail-essentials/denmark-publishes-pfas-ban-in-clothing-and-footwear">Danish order BEK 464 (2 May 2025), via TÜV SÜD</a> · ECHA announcement (19 November 2026), <a href="https://www.env-health.org/chemicals-agencys-socio-economic-committee-finalises-pfas-assessment-now-the-eu-needs-a-robust-pfas-restriction/">as reported by HEAL</a> · <a href="https://www.bdlaw.com/publications/new-eu-pfhxa-limits-take-effect-amid-expanding-pfas-rules-for-apparel-and-textiles/">Beveridge &amp; Diamond (2026), on the French ban and the EU PFHxA rule</a></p>
+            </article>
+        </div>
+    </section>
+
+    <h2 id="sources">Sources</h2>
     <ul class="sources">
-        <li>Gremmel et al. (2016). <a href="https://pubmed.ncbi.nlm.nih.gov/27376856/">pubmed.ncbi.nlm.nih.gov/27376856</a></li>
+        <li>Gremmel et al. (2016), Chemosphere. <a href="https://pubmed.ncbi.nlm.nih.gov/27376856/">pubmed.ncbi.nlm.nih.gov/27376856</a></li>
         <li>Greenpeace (2016), Leaving traces. <a href="https://www.greenpeace.org/static/planet4-international-stateless/2016/01/5db6f1ce-leaving-traces-technical-report.pdf">PDF</a></li>
         <li>Toxic-Free Future (2022). <a href="https://toxicfreefuture.org/research/pfas-in-stain-water-resistant-products-study/results/">link</a></li>
         <li>Ecology Center (2019). <a href="https://ecocenter.org/our-work/healthy-stuff-lab/reports/wolverine-worldwide-shoes-pfas-results">link</a></li>
         <li>Gonzalez de Vega et al. (2024). <a href="https://doi.org/10.1016/j.aca.2024.342754">doi</a></li>
-        <li>Umweltbundesamt (2014), tests of outdoor jackets. <a href="https://www.umweltbundesamt.de/en/press/pressinformation/uba-tests-outdoor-jackets-weather-proofing-is">link</a></li>
+        <li>Umweltbundesamt (2014), Texte 47/2014. <a href="https://www.umweltbundesamt.de/en/publikationen/understanding-the-exposure-pathways-of-per">link</a></li>
+        <li>Environmental Defence (2024), PFAS in Winter Gloves. <a href="https://environmentaldefence.ca/wp-content/uploads/2024/05/PFAS-in-Winter-Gloves-Canada-2024.pdf">PDF</a></li>
+        <li>NRDC (2026), PFAS textile testing. <a href="https://www.nrdc.org/sites/default/files/2026-06/PFAS_Textile_Testing_R_26-06-C_05_locked.pdf">PDF</a></li>
+        <li>Danish EPA, Survey 136 (rev. 2022); van der Veen et al. (2022); Wu et al. (2014), Environmental Research; Berlinski et al. (2025), Toxicology Reports 15, 102095; Müller et al. (2023); Nilsson et al. (2010); Tænk (2025); European Environment Agency (2024).</li>
+        <li>Regulation updates: <a href="https://www.tuvsud.com/en/knowledge-hub/technical-updates/consumer-products-and-retail-essentials/denmark-publishes-pfas-ban-in-clothing-and-footwear">Danish order BEK 464 (TÜV SÜD)</a> · <a href="https://www.env-health.org/chemicals-agencys-socio-economic-committee-finalises-pfas-assessment-now-the-eu-needs-a-robust-pfas-restriction/">ECHA announcement (HEAL)</a> · <a href="https://www.bdlaw.com/publications/new-eu-pfhxa-limits-take-effect-amid-expanding-pfas-rules-for-apparel-and-textiles/">Beveridge &amp; Diamond (2026)</a></li>
     </ul>
 </main>
 

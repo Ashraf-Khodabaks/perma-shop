@@ -117,18 +117,7 @@
                         ${labelInner(p)}
                     </div>
 
-                    <h2>Why you avoid it</h2>
-
-                    <div class="evidence">
-                        <div class="meta-line">
-                            <span class="chip ${a.level}">Level: ${LEVELS[a.level].name}</span>
-                            ${evBadge(a)}
-                        </div>
-                        <p>${a.avoid}</p>
-                        ${a.amount ? `<p><strong>Measured:</strong> ${a.amount}</p>` : ''}
-                        <p class="small"><strong>Basis:</strong> ${a.basis}</p>
-                        <p class="small">Level shows how often PFAS were found in conventional versions of this product. “Unknown” means we found no tests, not that it is safe. See <a href="learn.html#sources">the sources</a> and <a href="materials.html">our materials</a>.</p>
-                    </div>
+                    ${stepsHtml(a)}
 
                 </div>
 
