@@ -11,7 +11,7 @@ const AMOUNT_JACKET = '0.03–719 µg/m²';
 const LEVELS = {
     high:    { name: 'High',          points: 3 },
     medium:  { name: 'Medium',        points: 2 },
-    unknown: { name: 'Low / unknown', points: 1 }
+    unknown: { name: 'Low / unknown', points: 0 }
 };
 
 const EVIDENCE = {
