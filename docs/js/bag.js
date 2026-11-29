@@ -1,8 +1,5 @@
 // Winkelmandje. Slaat op in de browser (localStorage).
 
-// Punten per product: onze eigen schatting, alleen voor de meter.
-const POINTS = { parka: 3, sneaker: 2, chino: 2, hat: 1, wax: 3, gloves: 1, boots: 2, jacket: 3 };
-
 const Bag = {
     read() {
         try { return JSON.parse(localStorage.getItem('perma-bag')) || []; }

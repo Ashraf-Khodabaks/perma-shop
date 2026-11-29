@@ -472,7 +472,10 @@ body.alpine .view-thumb.selected { border-color: var(--ice); }
 }
 
 /* ---------- Mandje: meter voor wat je vermijdt ---------- */
-.meter-card .gauge[data-level] .gauge-fill { background: #1F7A4D; }
+.meter-card .gauge[data-level="none"] .gauge-fill   { background: #75685E; }
+.meter-card .gauge[data-level="low"] .gauge-fill    { background: #1F7A4D; }
+.meter-card .gauge[data-level="medium"] .gauge-fill { background: #B5470E; }
+.meter-card .gauge[data-level="high"] .gauge-fill   { background: #D6264F; }
 .avoid-line { margin: 0 0 8px; font-size: 15px; }
 .evidence-count { font-size: 14px; color: var(--soft); }
 

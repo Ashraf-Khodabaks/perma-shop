@@ -47,8 +47,8 @@
         text: 'Add something to your bag to see what you avoid.' };
     }
     if (score === 0) {
-      return { key: 'none', name: 'Low / unknown',
-        text: 'The items in your bag are product types where few or no PFAS were found, or no tests exist. Everything in your bag is still made without intentionally added PFAS.' };
+      return { key: 'none', name: 'No test data yet',
+        text: 'The items in your bag are product types where no test data was found. Everything in your bag is still made without intentionally added PFAS.' };
     }
     if (score <= 3) {
       return { key: 'low', name: 'Low',
@@ -69,6 +69,8 @@
 
     let total = 0;
     let score = 0;
+    let withData = 0;
+    let withoutData = 0;
     const evidence = { strong: 0, moderate: 0, weak: 0 };
 
     if (items.length === 0) {
@@ -84,6 +86,8 @@
 
         total += p.price;
         score += LEVELS[a.level].points;
+        if (a.level === 'unknown') withoutData++;
+        else withData++;
         evidence[a.evidence]++;
 
         return `
@@ -112,7 +116,7 @@
       <div class="gauge-scale"><span>None</span><span>Low</span><span>Medium</span><span>High</span></div>
       <p class="level">${lv.name}</p>
       <p>${lv.text}</p>
-      ${items.length ? `<p class="evidence-count">Evidence behind this score: ${evidence.strong} strong, ${evidence.moderate} moderate, ${evidence.weak} weak.</p>` : ''}
+      ${items.length ? `<p class="evidence-count">${withData} ${withData === 1 ? 'item' : 'items'} with test data, ${withoutData} without. Evidence: ${evidence.strong} strong, ${evidence.moderate} moderate, ${evidence.weak} weak.</p>` : ''}
       <p class="fine">This meter is an illustration, not a measurement of your exposure. A product type scores 3 if tests found PFAS in most conventional versions (High), 2 if findings are mixed or older (Medium), and 0 if few/none were found or no tests exist (Low / unknown). “Low / unknown” does not mean safe. “${CLAIM}” is not a guarantee of zero traces. See <a href="materials.html">our materials</a> and <a href="learn.html#sources">the sources</a>.</p>
     `;
 

@@ -1,13 +1,14 @@
-// PFAS-gegevens per product. Bron: PFAS.docx en team-mockups (1, 1b, 2-4).
+// PFAS-gegevens per product. Bron: PFAS.docx en team-feedback.
 // Perma maakt kleding ZONDER PFAS. De labels, de drie stappen en de meter tonen wat je daardoor vermijdt.
 
 const CLAIM = 'Made without intentionally added PFAS';
 
-// Gremmel et al. (2016) meldt 0.03-719 µg/m² voor 16 jassen.
+// Bron (UBA Texte 47/2014 & Gremmel et al. 2016): 0,03–719 µg/m² voor 16 jassen (2011/12).
+// Omgerekend naar 0,06–1.400 µg per jas op basis van onze eigen aanname van 2 m² stof.
 const AMOUNT_JACKET = '0.03–719 µg/m²';
 
 // level = hoe vaak PFAS voorkomt in gewone versies van dit product (uit de tests)
-// points = telt mee in de meter in de tas
+// points = telt mee in de meter in de tas (unknown telt niet mee = 0 punten)
 const LEVELS = {
     high:    { name: 'High',          points: 3 },
     medium:  { name: 'Medium',        points: 2 },
@@ -38,12 +39,17 @@ function noDataSteps(productText) {
     ];
 }
 
+const UBA_GREMMEL_LINK = '<a href="https://www.umweltbundesamt.de/en/publikationen/understanding-the-exposure-pathways-of-per">UBA Texte 47/2014 / Gremmel et al. (2016)</a>';
+const NRDC_2026_LINK = '<a href="https://www.nrdc.org/sites/default/files/2026-06/PFAS_Textile_Testing_R_26-06-C_05_locked.pdf">NRDC (2026)</a>';
+const GREENPEACE_2016_LINK = '<a href="https://www.greenpeace.org/static/planet4-international-stateless/2016/01/5db6f1ce-leaving-traces-technical-report.pdf">Greenpeace (2016)</a>';
+const ECOLOGY_2019_LINK = '<a href="https://ecocenter.org/our-work/healthy-stuff-lab/reports/wolverine-worldwide-shoes-pfas-results">Ecology Center (2019)</a>';
+
 const JACKET_STEPS = [
     step(
         'found',
         'Found',
-        'Sixteen outdoor jackets bought in 2011/12 contained PFAS, from 0.03 to 719 µg per m² of fabric. Tests in 2025 found far less in rain jackets from big outdoor brands (see “Is it getting better?”).',
-        '<a href="https://pubmed.ncbi.nlm.nih.gov/27376856/">Gremmel et al. (2016), Chemosphere</a>'
+        'Sixteen outdoor jackets bought in 2011/12 contained 0.03–719 µg/m² of measurable PFAS (approx. 0.06–1,400 µg per jacket assuming 2 m² of fabric; only measurable PFAS were counted, not polymeric PFAS). Newer NRDC (2026) testing shows a shift toward less PFAS: 0 adult rain jackets and 2 of 8 children’s rain jackets exceeded 100 ppm (see “Is it getting better?”).',
+        `${UBA_GREMMEL_LINK} · ${NRDC_2026_LINK}`
     ),
     step(
         'found',
@@ -55,30 +61,30 @@ const JACKET_STEPS = [
         'partly',
         'Partly',
         'A model estimates about 0.054 ng PFOA per kg body weight per day from jackets, 3 to 10 times below the intake from food. In a study of 68 California children, wearing waterproof clothes more often went with higher PFOS and PFNA in the blood. That is an association, not proof.',
-        '<a href="https://www.umweltbundesamt.de/en/publikationen/understanding-the-exposure-pathways-of-per">Umweltbundesamt, Texte 47/2014</a> · Wu et al. (2014), Environmental Research'
+        `${UBA_GREMMEL_LINK} · Wu et al. (2014), Environmental Research`
     )
 ];
 
 const JACKET = {
     level: 'high', evidence: 'strong', amount: AMOUNT_JACKET,
-    ours: 'Fluorine-free DWR, polyurethane (PU) waterproof layer, PU seam tape.',
-    avoid: 'PFAS in the water-repellent finish. Tested jackets contained ' + AMOUNT_JACKET + '.',
+    ours: 'Polyester shell with fluorine-free DWR, polyurethane (PU) waterproof layer, and PU seam tape.',
+    avoid: 'PFAS in the water-repellent finish. Sixteen jackets (2011/12) contained ' + AMOUNT_JACKET + ' of measurable PFAS (approx. 0.06–1,400 µg assuming 2 m² of fabric); NRDC (2026) found 0 adult and 2 of 8 children’s rain jackets above 100 ppm.',
     intro: 'Our parka is made without a fluorinated finish. This is what researchers found for conventional waterproof jackets that do use one.',
     steps: JACKET_STEPS,
-    basis: 'PFAS found in 16 jackets (Gremmel et al. 2016), 9 of 11 (Greenpeace 2016) and 9 of 13 (Toxic-Free Future 2022).'
+    basis: 'Measurable PFAS found in 16 jackets (UBA Texte 47/2014 / Gremmel et al. 2016: 0.03–719 µg/m²), 9 of 11 (Greenpeace 2016) and 9 of 13 (Toxic-Free Future 2022); newer NRDC (2026) tests found 0 adult and 2 of 8 children’s rain jackets above 100 ppm.'
 };
 
 const PANTS = {
     level: 'unknown', evidence: 'weak', amount: null,
-    ours: 'No fluorinated DWR finish. No PTFE/ePTFE membrane.',
-    avoid: 'No test of cotton trousers found. Outdoor trousers use treated synthetic fabric where PFAS were found.',
-    intro: 'Our trousers are made mostly of cotton with no fluorinated stain- or water-repellent finish. Outdoor trousers are not cotton trousers.',
+    ours: 'Tightly woven cotton-elastane with a fluorine-free wax/water-repellent finish; no fluorinated DWR or PTFE/ePTFE membrane.',
+    avoid: 'No test of cotton trousers found. Older outdoor trousers tested had PFAS (8 of 8), while NRDC (2026) shows fewer high readings in newer rainwear.',
+    intro: 'Our trousers are made mostly of cotton with a fluorine-free water-repellent finish. Outdoor trousers are not cotton trousers.',
     steps: [
         step(
             'partly',
             'Partly',
-            'Outdoor trousers: PFAS in 8 of 8 tested. Cotton trousers: no test found.',
-            '<a href="https://www.greenpeace.org/static/planet4-international-stateless/2016/01/5db6f1ce-leaving-traces-technical-report.pdf">Greenpeace (2016)</a>'
+            'Outdoor trousers: PFAS in 8 of 8 tested (2016). Newer NRDC (2026) tests show some improvement in newer rainwear (0 adult and 2 of 8 children’s rain jackets above 100 ppm). Cotton trousers: no test found.',
+            `${GREENPEACE_2016_LINK} · ${NRDC_2026_LINK}`
         ),
         step(
             'partly',
@@ -88,19 +94,20 @@ const PANTS = {
         ),
         step('none', 'No data', 'Not measured.', 'none found')
     ],
-    basis: 'Outdoor trousers: PFAS in 8 of 8 (Greenpeace 2016). Cotton trousers: no source found.'
+    basis: 'Outdoor trousers: PFAS in 8 of 8 (Greenpeace 2016); newer rainwear shows lower levels (NRDC 2026). Cotton trousers: no source found.'
 };
 
 const AVOID = {
     parka: JACKET,
     jacket: {
         ...JACKET,
+        ours: 'Polyester shell with fluorine-free DWR, polyurethane (PU) waterproof layer, PU seam tape, and synthetic insulation.',
         intro: 'Our ski jacket is made without a fluorinated finish. This is what researchers found for conventional waterproof jackets that do use one.'
     },
 
     suit: {
         level: 'high', evidence: 'moderate', amount: null,
-        ours: 'Fluorine-free DWR, polyurethane (PU) waterproof layer, PU seam tape, synthetic insulation.',
+        ours: 'Polyester shell with fluorine-free DWR, polyurethane (PU) waterproof layer, PU seam tape, synthetic insulation.',
         avoid: 'PFAS in the water-repellent finish, derived from children’s snowsuits and outdoor jackets. Adult ski suits were not measured.',
         intro: 'Our ski suit is made without a fluorinated finish. No adult ski suit was tested; this is derived from children’s snowsuits and jackets.',
         steps: [
@@ -108,7 +115,7 @@ const AVOID = {
                 'partly',
                 'Inferred',
                 'Children’s snowsuits and outdoor jackets contained PFAS; adult ski suits were not tested.',
-                'Danish EPA, Survey 136 (rev. 2022) · <a href="https://pubmed.ncbi.nlm.nih.gov/27376856/">Gremmel et al. (2016)</a>'
+                `Danish EPA, Survey 136 (rev. 2022) · ${UBA_GREMMEL_LINK}`
             ),
             step(
                 'partly',
@@ -132,30 +139,30 @@ const AVOID = {
 
     sneaker: {
         level: 'medium', evidence: 'moderate', amount: null,
-        ours: 'No fluorinated waterproofing coating.',
-        avoid: 'PFAS in the waterproofing coating. Older tests found PFAS, while a newer test did not.',
-        intro: 'Our waterproof sneakers have no fluorinated waterproofing coating. Older tests found PFAS in shoes, while a newer one did not.',
+        ours: 'Polyurethane (PU) waterproof membrane and fluorine-free DWR coating; no fluorinated waterproofing coating.',
+        avoid: 'Found in older tests of waterproof shoes (Greenpeace 2016: 7 of 7; Ecology Center 2019: 4 of 6, one manufacturer). Newer tests find less (Tænk 2025: 1 pair; NRDC 2026: 0 of 8 above 100 ppm).',
+        intro: 'Our waterproof sneakers use a PU membrane and fluorine-free DWR instead of a fluorinated waterproofing coating. Older tests found PFAS in shoes, while newer tests find less.',
         steps: [
             step(
                 'found',
                 'Found (older tests)',
-                'PFAS in 7 of 7 pairs (2016) and 4 of 6 (2019). In NRDC’s 2025 purchases, none of 8 shoes reached 100 ppm.',
-                '<a href="https://www.greenpeace.org/static/planet4-international-stateless/2016/01/5db6f1ce-leaving-traces-technical-report.pdf">Greenpeace (2016)</a> · <a href="https://ecocenter.org/our-work/healthy-stuff-lab/reports/wolverine-worldwide-shoes-pfas-results">Ecology Center (2019)</a> · <a href="https://www.nrdc.org/sites/default/files/2026-06/PFAS_Textile_Testing_R_26-06-C_05_locked.pdf">NRDC (2026)</a>'
+                'Found in older tests of waterproof shoes: 7 of 7 pairs (Greenpeace 2016) and 4 of 6 pairs from one manufacturer (Ecology Center 2019). Newer tests find less: Tænk (2025) found PFAS in 1 pair, and none of 8 shoes in NRDC (2026) exceeded 100 ppm.',
+                `${GREENPEACE_2016_LINK} · ${ECOLOGY_2019_LINK} · Tænk (2025) · ${NRDC_2026_LINK}`
             ),
             step(
                 'partly',
                 'Inferred',
                 'No release test on shoes. Shoes contained volatile fluorotelomer alcohols (2016, 2019); jackets release the same kind into the air.',
-                '<a href="https://www.greenpeace.org/static/planet4-international-stateless/2016/01/5db6f1ce-leaving-traces-technical-report.pdf">Greenpeace (2016)</a> · <a href="https://ecocenter.org/our-work/healthy-stuff-lab/reports/wolverine-worldwide-shoes-pfas-results">Ecology Center (2019)</a> · <a href="https://www.umweltbundesamt.de/en/publikationen/understanding-the-exposure-pathways-of-per">Umweltbundesamt (2014)</a>'
+                `${GREENPEACE_2016_LINK} · ${ECOLOGY_2019_LINK} · ${UBA_GREMMEL_LINK}`
             ),
             step('none', 'No data', 'Not measured.', 'none found')
         ],
-        basis: 'PFAS found in 7 of 7 shoes (Greenpeace 2016) and 4 of 6 (Ecology Center 2019); none >= 100 ppm in 8 pairs (NRDC 2026).'
+        basis: 'Older tests: 7 of 7 (Greenpeace 2016) and 4 of 6 from one maker (Ecology Center 2019). Newer tests: 1 pair (Tænk 2025) and 0 of 8 above 100 ppm (NRDC 2026).'
     },
 
     boots: {
         level: 'unknown', evidence: 'weak', amount: null,
-        ours: 'Hard plastic shell, no fluorinated treatment.',
+        ours: 'Hard polyurethane plastic shell, no fluorinated treatment.',
         avoid: 'Low / unknown. We found no tests of ski boots.',
         intro: 'Our ski boots have a hard plastic shell with no fluorinated treatment.',
         steps: noDataSteps('No test of ski boots found.'),
@@ -165,19 +172,19 @@ const AVOID = {
     gloves: {
         level: 'medium', evidence: 'moderate', amount: null,
         ours: 'No fluorinated DWR finish.',
-        avoid: 'PFAS in fluoroacrylic water-repellent coatings on textile winter gloves (found in 10 of 11 children’s/youth pairs).',
-        intro: 'Our gloves have no fluorinated finish. Many textile winter gloves carry a fluoroacrylic water-repellent coating. This is what researchers found for textile gloves that do (leather gloves have not been tested).',
+        avoid: 'PFAS found in some coated textile winter gloves (Canada 2024: 10 of 11 children’s gloves; Berlinski et al. 2025: 3 of 8 brands; KiK recall 2026).',
+        intro: 'Our gloves have no fluorinated finish. Coated textile winter gloves contained PFAS in some tests (leather gloves have not been tested).',
         steps: [
             step(
                 'found',
                 'Found',
-                'PFAS were found in 10 of 11 pairs of children’s and youth gloves tested in Canada (2024). The one adult glove Greenpeace tested in 2016 had none.',
-                '<a href="https://environmentaldefence.ca/wp-content/uploads/2024/05/PFAS-in-Winter-Gloves-Canada-2024.pdf">Environmental Defence (2024)</a> · <a href="https://www.greenpeace.org/static/planet4-international-stateless/2016/01/5db6f1ce-leaving-traces-technical-report.pdf">Greenpeace (2016)</a>'
+                'Coated textile winter gloves contained PFAS in some tests: 10 of 11 pairs of children’s and youth gloves in Canada (2024), 3 of 8 brands in Berlinski et al. (2025), and a 2026 KiK product recall. One adult glove tested by Greenpeace (2016) had none.',
+                `<a href="https://environmentaldefence.ca/wp-content/uploads/2024/05/PFAS-in-Winter-Gloves-Canada-2024.pdf">Environmental Defence (2024)</a> · Berlinski et al. (2025) · KiK recall (2026) · ${GREENPEACE_2016_LINK}`
             ),
             step(
                 'partly',
                 'Partly',
-                'Two children’s mittens released PFAS into artificial saliva and wash water in Danish tests. A 2025 study of eight glove brands found none in the water that leached out.',
+                'Two children’s mittens released PFAS into artificial saliva and wash water in Danish tests. Berlinski et al. (2025) found PFAS in 3 of 8 brands but none in the water that leached out.',
                 'Danish EPA, Survey 136 (rev. 2022) · Berlinski et al. (2025), Toxicology Reports 15, 102095'
             ),
             step(
@@ -187,28 +194,28 @@ const AVOID = {
                 'none found'
             )
         ],
-        basis: 'PFAS found in 10 of 11 textile winter gloves (Environmental Defence 2024); mixed release results.'
+        basis: 'Coated textile winter gloves: 10 of 11 (Environmental Defence 2024), 3 of 8 brands (Berlinski et al. 2025), and KiK recall (2026); mixed release results.'
     },
 
     hat: {
         level: 'unknown', evidence: 'weak', amount: null,
-        ours: 'No fluorinated DWR finish.',
+        ours: 'Tightly woven cotton canvas with a fluorine-free wax/water-repellent finish; no fluorinated DWR.',
         avoid: 'Low / unknown. We found no tests of hats or beanies.',
-        intro: 'Our beanie has no fluorinated DWR finish.',
+        intro: 'Our hat uses tightly woven cotton canvas with a fluorine-free finish.',
         steps: noDataSteps('No test of hats or beanies found.'),
         basis: 'No source found about hats or beanies.'
     },
 
     wax: {
         level: 'high', evidence: 'strong', amount: '1,040–51,700 µg fluorine per gram',
-        ours: 'Fluorine-free glide wax.',
-        avoid: 'Fluorinated glide wax. Tested waxes contained 1,040–51,700 µg fluorine per gram.',
+        ours: 'Fluorine-free paraffin glide wax.',
+        avoid: 'Fluorinated glide wax. Only fluorinated waxes were measured; those tested contained 1,040–51,700 µg fluorine per gram.',
         intro: 'Our ski wax is a fluorine-free glide wax. This is what researchers found for conventional fluorinated ski waxes.',
         steps: [
             step(
                 'found',
                 'Found',
-                'Ten waxes tested; the fluorinated ones held 1,040–51,700 µg fluorine per gram.',
+                'Ten fluorinated waxes tested held 1,040–51,700 µg fluorine per gram. Only fluorinated waxes were measured in that study; fluorine-free waxes were not tested there.',
                 '<a href="https://doi.org/10.1016/j.aca.2024.342754">Gonzalez de Vega et al. (2024)</a>'
             ),
             step(
@@ -224,12 +231,12 @@ const AVOID = {
                 'Nilsson et al. (2010)'
             )
         ],
-        basis: 'Fluorinated waxes contained 1,040–51,700 µg fluorine per gram (Gonzalez de Vega et al. 2024); higher PFAS in ski-area snow/soil and waxers’ blood.'
+        basis: 'Only fluorinated waxes were measured (Gonzalez de Vega et al. 2024: 1,040–51,700 µg fluorine per gram); higher PFAS in ski-area snow/soil and waxers’ blood.'
     },
 
     puffer: {
         level: 'high', evidence: 'moderate', amount: null,
-        ours: 'No fluorinated finish. Polyurethane (PU) waterproof coating on a 100% recycled polyester shell.',
+        ours: 'Polyester shell with fluorine-free DWR, polyurethane (PU) waterproof coating, and down fill.',
         avoid: 'PFAS in the water-repellent finish, derived from puffer and outdoor jacket tests. Water-repellent down was not tested.',
         intro: 'Our puffer jacket is made without a fluorinated finish. The shell finish is like waterproof jackets, so High is derived; water-repellent down was not tested.',
         steps: [
@@ -257,7 +264,7 @@ const AVOID = {
 
     hoodie: {
         level: 'unknown', evidence: 'weak', amount: null,
-        ours: 'No water- or stain-repellent finish added.',
+        ours: 'Cotton fleece with no water- or stain-repellent finish added.',
         avoid: 'Low / unknown. We found no tests of hoodies or sweatshirts.',
         intro: 'Our hoodie has no water- or stain-repellent finish added.',
         steps: noDataSteps('No test of hoodies found.'),
