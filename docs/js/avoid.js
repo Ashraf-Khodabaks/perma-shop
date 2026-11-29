@@ -83,7 +83,12 @@ const AVOID = {
         avoid: 'Fluorinated glide wax. Tested waxes contained 1,040–51,700 µg fluorine per gram.',
         basis: 'Only waxes that contain fluorine were measured (Gonzalez de Vega et al. 2024). Fluorine-free waxes were not found to contain it.'
     },
-
+    puffer: {
+        level: 'high', evidence: 'moderate', amount: null,
+        ours: 'No fluorinated finish. Polyurethane (PU) waterproof coating on a 100% recycled polyester shell.',
+        avoid: 'PFAS in the water-repellent finish, as found in the jackets tested. Puffer jackets were not measured on their own.',
+        basis: 'Inferred from tests on outdoor jackets: PFAS found in 16 jackets (Gremmel et al. 2016), 9 of 11 (Greenpeace 2016) and 9 of 13 (Toxic-Free Future 2022).'
+    },
     hoodie: {
         level: 'unknown', evidence: 'weak', amount: null,
         ours: 'No water- or stain-repellent finish added.',

@@ -31,7 +31,7 @@
   {
     "id": "sneaker",
     "collection": "everyday",
-    "name": "Trail Sneaker",
+    "name": "Hiking shoes",
     "category": "Footwear",
     "price": 129.0,
     "description": "Waterproof sneaker for wet streets and muddy parks.",
@@ -51,7 +51,7 @@
   {
     "id": "hat",
     "collection": "everyday",
-    "name": "Drizzle Bucket Hat",
+    "name": "Beanie",
     "category": "Accessories",
     "price": 45.0,
     "description": "Bucket hat with a wide brim. Keeps rain off your face.",
@@ -61,7 +61,7 @@
   {
     "id": "wax",
     "collection": "alpine",
-    "name": "Wax",
+    "name": "Ski Wax",
     "category": "Gear",
     "price": 38.0,
     "description": "Fluorine-free glide wax for the base of your skis.",
@@ -71,7 +71,7 @@
   {
     "id": "gloves",
     "collection": "alpine",
-    "name": "Gloves",
+    "name": "Ski Gloves",
     "category": "Gloves",
     "price": 79.0,
     "description": "Leather ski gloves with a soft knit cuff.",
@@ -107,5 +107,21 @@
     "description": "One-piece insulated ski suit with a belt and a contrast collar.",
     "content": "Recycled polyester shell, synthetic insulation",
     "wash": "Gentle wash at 30°C."
+  },
+  {
+    "id": "puffer",
+    "collection": "everyday",
+    "name": "Canal Puffer",
+    "category": "Outerwear",
+    "price": 249.0,
+    "description": "Glossy navy puffer jacket with a hood and elastic cuffs. The Perma logo sits on the chest.",
+    "content": "100% recycled polyester shell, PU coating, 80% duck down and 20% duck feathers fill, 100% polyester lining",
+    "wash": "Gentle wash at 30°C.",
+    "views": [
+      { "id": "front", "name": "Front", "image": "img/puffer-front.jpg" },
+      { "id": "back", "name": "Back", "image": "img/puffer-back.jpg" }
+    ],
+    "detailImage": "img/puffer-layers.jpg",
+    "detailAlt": "Layers of the puffer: glossy recycled polyester shell, PU coating, duck down fill and polyester lining"
   }
 ]

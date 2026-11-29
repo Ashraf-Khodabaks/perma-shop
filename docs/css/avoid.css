@@ -181,3 +181,13 @@ body.alpine .view-thumb.selected { border-color: var(--ice); }
     .mat-intro { grid-template-columns: 1fr; gap: 16px; }
     .mat-scroll thead th, .mat-scroll tbody th, .mat-scroll tbody td { padding: 14px; }
 }
+
+/* ---------- Detailafbeelding onder de productpagina ---------- */
+.detail-wide { grid-column: 1 / -1; position: relative; z-index: 2; margin-top: 24px; padding-top: 24px; background: var(--rain); }
+body.alpine .detail-wide { background: var(--sea); }
+.detail-wide h2 { margin: 0 0 16px; font-size: 26px; }
+.detail-wide img { display: block; width: 100%; max-width: 1100px; border-radius: 10px; }
+
+@media (min-width: 1001px) {
+    #grid-everyday { grid-template-columns: repeat(3, 1fr); }
+}

@@ -131,6 +131,13 @@
                     </div>
 
                 </div>
+
+                                ${p.detailImage ? `
+                    <section class="detail-wide">
+                        <h2>What’s inside</h2>
+                        <img src="${p.detailImage}" alt="${p.detailAlt || ''}">
+                    </section>
+                ` : ''}
             `;
 
             // Kleur kiezen
