@@ -969,3 +969,19 @@ footer,
 @media (min-width: 1201px) {
     .grid { grid-template-columns: repeat(5, 1fr); }
 }
+
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 8px 18px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+}
