@@ -123,5 +123,14 @@
     ],
     "detailImage": "img/puffer-layers.jpg",
     "detailAlt": "Layers of the puffer: glossy recycled polyester shell, PU coating, duck down fill and polyester lining"
+  },
+  {
+    "id": "spray",
+    "collection": "everyday",
+    "name": "Fluorine-free DWR Spray",
+    "category": "Gear",
+    "price": 20.0,
+    "description": "DWR Spray",
+    "content": "100% PFAS free DWR spray"
   }
 ]
