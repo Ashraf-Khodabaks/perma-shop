@@ -54,8 +54,8 @@
     "name": "Beanie",
     "category": "Accessories",
     "price": 45.0,
-    "description": "Bucket hat with a wide brim. Keeps rain off your face.",
-    "content": "100% cotton canvas",
+    "description": "Soft merino, a deep folded cuff and a quiet embroidered PERMA on the front. Built for cold days.",
+    "content": "100% wool",
     "wash": "Spot clean only."
   },
   {
@@ -113,7 +113,7 @@
     "collection": "everyday",
     "name": "Canal Puffer",
     "category": "Outerwear",
-    "price": 249.0,
+    "price": 300.0,
     "description": "Glossy navy puffer jacket with a hood and elastic cuffs. The Perma logo sits on the chest.",
     "content": "100% recycled polyester shell, PU coating, 80% duck down and 20% duck feathers fill, 100% polyester lining",
     "wash": "Gentle wash at 30°C.",
@@ -130,8 +130,8 @@
     "name": "Fluorine-free DWR Spray",
     "category": "Gear",
     "price": 20.0,
-    "description": "DWR Spray",
-    "content": "100% PFAS free DWR spray",
+    "description": "DWR-Spray: Fluorine-free DWR based on hydrophobically modified cellulose.",
+    "content": "500ml PFAS free DWR spray",
     "wash": "Apply to the garment"
   }
 ]

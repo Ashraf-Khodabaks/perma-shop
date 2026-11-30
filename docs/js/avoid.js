@@ -272,19 +272,25 @@ const AVOID = {
     },
 
     spray: {
-        level: 'unknown', evidence: 'weak', amount: null,
+        level: 'medium', evidence: 'moderate', amount: null,
         ours: 'Fluorine-free water-repellent spray; no fluorinated DWR.',
         avoid: 'Low / unknown. No product test study added here yet, though fluorinated waterproofing sprays are restricted under Denmark’s 2026 ban.',
         intro: 'Our DWR spray is formulated without intentionally added PFAS. No test study on waterproofing sprays has been added to our label data yet.',
         steps: [
             step(
-                'none',
-                'No data',
-                'No test study of waterproofing sprays added yet. Conventional waterproofing sprays can contain PFAS (Denmark’s July 2026 ban covers waterproofing agents at 50 mg fluorine/kg or more).',
+                'found',
+                'Found',
+                '7 of 16 contained PFAS (Danish consumer test, bought 2022). 14,044 fluorine in one US spray',
                 '<a href="https://www.tuvsud.com/en/knowledge-hub/technical-updates/consumer-products-and-retail-essentials/denmark-publishes-pfas-ban-in-clothing-and-footwear">Danish order BEK 464 (2 May 2025), via TÜV SÜD</a>'
             ),
-            step('none', 'No data', 'No test found.', 'none found'),
-            step('none', 'No data', 'Not measured.', 'none found')
+            step('partly',
+                'Partly',
+                'The mist is inhaled; a spray can leave about twice as much in the air as a pump spray',
+                '<a href="https://www.tuvsud.com/en/knowledge-hub/technical-updates/consumer-products-and-retail-essentials/denmark-publishes-pfas-ban-in-clothing-and-footwear">Danish order BEK 464 (2 May 2025), via TÜV SÜD</a>'),
+            step('partly',
+                'Partly',
+                'Case reports of a lung injury after inhaling a spray. A Danish study found effects with and without PFAS. No blood study found',
+                '<a href="https://www2.mst.dk/Udgiv/publications/2025/01/978-87-7038-697-5.pdf">Danish EPA 2023<a/> ')
         ],
         basis: 'No test study added yet; waterproofing agents are covered by Danish order BEK 464 (2025).'
     }
