@@ -269,6 +269,24 @@ const AVOID = {
         intro: 'Our hoodie has no water- or stain-repellent finish added.',
         steps: noDataSteps('No test of hoodies found.'),
         basis: 'No source found about hoodies yet.'
+    },
+
+    spray: {
+        level: 'unknown', evidence: 'weak', amount: null,
+        ours: 'Fluorine-free water-repellent spray; no fluorinated DWR.',
+        avoid: 'Low / unknown. No product test study added here yet, though fluorinated waterproofing sprays are restricted under Denmark’s 2026 ban.',
+        intro: 'Our DWR spray is formulated without intentionally added PFAS. No test study on waterproofing sprays has been added to our label data yet.',
+        steps: [
+            step(
+                'none',
+                'No data',
+                'No test study of waterproofing sprays added yet. Conventional waterproofing sprays can contain PFAS (Denmark’s July 2026 ban covers waterproofing agents at 50 mg fluorine/kg or more).',
+                '<a href="https://www.tuvsud.com/en/knowledge-hub/technical-updates/consumer-products-and-retail-essentials/denmark-publishes-pfas-ban-in-clothing-and-footwear">Danish order BEK 464 (2 May 2025), via TÜV SÜD</a>'
+            ),
+            step('none', 'No data', 'No test found.', 'none found'),
+            step('none', 'No data', 'Not measured.', 'none found')
+        ],
+        basis: 'No test study added yet; waterproofing agents are covered by Danish order BEK 464 (2025).'
     }
 };
 

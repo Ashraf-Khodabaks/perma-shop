@@ -131,6 +131,7 @@
     "category": "Gear",
     "price": 20.0,
     "description": "DWR Spray",
-    "content": "100% PFAS free DWR spray"
+    "content": "100% PFAS free DWR spray",
+    "wash": "Apply to the garment"
   }
 ]
