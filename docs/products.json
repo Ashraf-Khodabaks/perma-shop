@@ -10,8 +10,8 @@
     "wash": "Machine wash at 30°C.",
     "colors": [
       { "id": "black", "name": "Black", "image": "img/parka-black.jpg", "hex": "#222222" },
-      { "id": "navy", "name": "Navy", "image": "img/parka-navy.jpg", "hex": "#172B45" },
-      { "id": "olive", "name": "Olive", "image": "img/parka-olive.jpg", "hex": "#596044" }
+      { "id": "navy", "name": "Dusty blue", "image": "img/parka-navy.jpg", "hex": "#8A9CAA" },
+      { "id": "olive", "name": "Sage", "image": "img/parka-olive.jpg", "hex": "#899580" }
     ]
   },
   {
