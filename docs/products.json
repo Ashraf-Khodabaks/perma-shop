@@ -65,7 +65,7 @@
     "category": "Gear",
     "price": 38.0,
     "description": "Fluorine-free glide wax for the base of your skis.",
-    "content": "Paraffin wax, fluorine-free",
+    "content": "70% beeswax, 30% carnauba wax. Target formula, made without paraffin or intentionally added PFAS.",
     "wash": "Apply to a clean ski base."
   },
   {
@@ -85,7 +85,7 @@
     "category": "Ski jacket",
     "price": 329.0,
     "description": "Short puffer jacket with a faux-fur hood. Warm and water-repellent.",
-    "content": "Polyester shell, synthetic insulation, polyester faux-fur trim",
+    "content": "100% recycled polyester shell, synthetic insulation, polyester faux-fur trim",
     "wash": "Gentle wash at 30°C."
   },
   {
@@ -105,7 +105,7 @@
     "category": "Ski suit",
     "price": 389.0,
     "description": "One-piece insulated ski suit with a belt and a contrast collar.",
-    "content": "Recycled polyester shell, synthetic insulation",
+    "content": "100% recycled polyester shell, synthetic insulation",
     "wash": "Gentle wash at 30°C."
   },
   {
